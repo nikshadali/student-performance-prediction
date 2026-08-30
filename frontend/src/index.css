@@ -1,0 +1,313 @@
+* {
+  box-sizing: border-box;
+}
+
+:root {
+  font-family:
+    Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+    sans-serif;
+
+  color: #172033;
+  background: #f5f7fb;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+}
+
+button,
+input,
+select {
+  font: inherit;
+}
+
+.app {
+  min-height: 100vh;
+  padding: 48px 20px;
+}
+
+.container {
+  width: 100%;
+  max-width: 960px;
+  margin: 0 auto;
+}
+
+.hero {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  margin-bottom: 32px;
+}
+
+.hero-icon {
+  width: 58px;
+  height: 58px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 16px;
+  background: #ffffff;
+
+  font-size: 28px;
+
+  box-shadow: 0 8px 30px rgba(23, 32, 51, 0.08);
+}
+
+.hero h1 {
+  margin: 0 0 6px;
+  font-size: 32px;
+  line-height: 1.2;
+}
+
+.hero p {
+  margin: 0;
+  color: #667085;
+  font-size: 16px;
+}
+
+.prediction-form {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.prediction-form section {
+  padding: 28px;
+
+  background: #ffffff;
+
+  border: 1px solid #e6eaf0;
+  border-radius: 18px;
+
+  box-shadow: 0 8px 30px rgba(23, 32, 51, 0.05);
+}
+
+.prediction-form section h2 {
+  margin: 0 0 24px;
+
+  font-size: 20px;
+  color: #172033;
+}
+
+.prediction-form section > div {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+
+  margin-bottom: 18px;
+}
+
+.prediction-form section > div:last-child {
+  margin-bottom: 0;
+}
+
+.prediction-form label {
+  font-size: 14px;
+  font-weight: 600;
+  color: #344054;
+}
+
+.prediction-form input,
+.prediction-form select {
+  width: 100%;
+  height: 44px;
+
+  padding: 0 12px;
+
+  border: 1px solid #d0d5dd;
+  border-radius: 10px;
+
+  background: #ffffff;
+  color: #172033;
+
+  outline: none;
+
+  transition:
+    border-color 0.2s,
+    box-shadow 0.2s;
+}
+
+.prediction-form input:focus,
+.prediction-form select:focus {
+  border-color: #4f46e5;
+
+  box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.12);
+}
+
+.prediction-form p {
+  margin: 0;
+
+  font-size: 13px;
+  color: #d92d20;
+}
+
+.predict-button {
+  width: 100%;
+  height: 50px;
+
+  border: 0;
+  border-radius: 12px;
+
+  background: #4f46e5;
+  color: white;
+
+  font-size: 16px;
+  font-weight: 600;
+
+  cursor: pointer;
+
+  transition:
+    transform 0.15s,
+    background 0.15s;
+}
+
+.predict-button:hover {
+  background: #4338ca;
+}
+
+.predict-button:active {
+  transform: translateY(1px);
+}
+
+@media (min-width: 700px) {
+  .prediction-form section {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+  }
+
+  .prediction-form section h2 {
+    grid-column: 1 / -1;
+  }
+
+  .prediction-form section > div {
+    margin-bottom: 0;
+  }
+}
+.prediction-result {
+  padding: 48px 32px;
+
+  text-align: center;
+
+  background: #ffffff;
+
+  border: 1px solid #e6eaf0;
+  border-radius: 18px;
+
+  box-shadow: 0 8px 30px rgba(23, 32, 51, 0.05);
+}
+
+.prediction-result-label {
+  margin: 0 0 12px;
+
+  font-size: 18px;
+  font-weight: 600;
+
+  color: #667085;
+}
+
+.prediction-result-value {
+  margin: 16px 0;
+
+  font-size: 72px;
+  font-weight: 800;
+  line-height: 1;
+}
+
+.prediction-result-description {
+  margin: 0 auto 28px;
+
+  color: #667085;
+}
+.prediction-result-value span {
+  margin-left: 6px;
+
+  font-size: 24px;
+  font-weight: 600;
+
+  color: #667085;
+}
+
+.prediction-performance {
+  margin: 16px 0 20px;
+
+  font-size: 17px;
+  font-weight: 600;
+
+  color: #4f46e5;
+}
+
+.prediction-progress {
+  width: 100%;
+  max-width: 600px;
+  height: 10px;
+
+  margin: 0 auto 24px;
+
+  overflow: hidden;
+
+  border-radius: 999px;
+
+  background: #e9edf3;
+}
+
+.prediction-progress-bar {
+  height: 100%;
+
+  border-radius: inherit;
+
+  background: #4f46e5;
+
+  transition: width 0.7s ease;
+}
+.prediction-error-card {
+  padding: 40px 32px;
+
+  text-align: center;
+
+  background: #ffffff;
+
+  border: 1px solid #e6eaf0;
+  border-radius: 18px;
+
+  box-shadow: 0 8px 30px rgba(23, 32, 51, 0.05);
+}
+
+.prediction-error-card h2 {
+  margin: 0 0 12px;
+
+  font-size: 24px;
+}
+
+.prediction-error-card p {
+  margin: 0 auto 24px;
+
+  max-width: 560px;
+
+  color: #667085;
+  line-height: 1.6;
+}
+@media (max-width: 699px) {
+  .app {
+    padding: 28px 16px;
+  }
+
+  .hero {
+    align-items: flex-start;
+  }
+
+  .hero h1 {
+    font-size: 25px;
+  }
+
+  .hero p {
+    font-size: 14px;
+  }
+
+  .prediction-form section {
+    padding: 20px;
+  }
+}
