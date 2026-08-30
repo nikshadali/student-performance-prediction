@@ -1,6 +1,6 @@
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
-from app.schemas import StudentPredictionRequest
+from backend.app.schemas import StudentPredictionRequest
 from src.models.schema import StudentInput
 from src.services.prediction_service import PredictionService
 
