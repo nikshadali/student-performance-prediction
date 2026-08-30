@@ -14,7 +14,7 @@ app.add_middleware(
     CORSMiddleware,
     allow_origins=[
     "http://localhost:5173",
-    "https://student-performance-prediction-eight-lemon.vercel.app/",
+    "https://student-performance-prediction-eight-lemon.vercel.app",
 ],
     allow_credentials=True,
     allow_methods=["*"],
